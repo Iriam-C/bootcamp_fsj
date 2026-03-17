@@ -1,0 +1,120 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Oleo+Script:wght@400;700&family=Pacifico&family=Titan+One&display=swap');
+
+/* pseudoclase root sirve para agregar datos en la raiz del css*/
+
+:root{
+    --primary-color: #f56003; /*variable en css*/
+    --second-color: #1a79cc; /*variable en css*/
+}
+
+html {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: gray !important;
+    background-image: url(../assets/images/background-adare-restaurant.jpg);
+    background-size: cover;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+      width: 80vw;  
+      margin: 0 auto;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+      font-family:  "Script", system-ui;
+      
+}
+
+
+.container .heading {
+     /*border: 2px solid green;*/
+     height: 10vw;
+    
+}
+
+.container .heading .navigation{
+    width: 40vw;
+    /*border: 2px solid red;*/
+    display: flex;
+    justify-content:space-around;
+    margin: 0 auto;
+}
+
+.container .heading .navigation .nav-item{
+    font-size: 1.2em;
+    color: white;
+    text-decoration: none;
+
+    &:hover{
+        color: var(--primary-color);
+        scale: 1.1;
+        text-decoration: underline;
+    }
+}
+
+
+.container .main-container{
+    /*border: 2px solid white;*/
+    margin-top: 2vh;
+}
+
+.container .main-container .main-text{
+    color: white;
+    font-size: 3em;
+    font-family: "Pacifico", cursive;
+    transition:all 5s;
+    /* sintasis opcional para activar el "hover" &:hover{
+    text-shadow: 0.1em 0.1em  var(--primary-color)}*/
+}
+
+.container .main-container .main-text:hover{
+    text-shadow: 0.1em 0.1em  var(--primary-color);
+    transition:all 0.7s;
+    scale: 0.95;
+}
+
+
+.container .main-container article{
+    /*border: 2px solid red;*/
+    max-width: 60vh;
+    margin: 0 auto;
+}
+
+.container .main-container .main-p-text{
+    color: gray;
+    font-size: 1.1em;
+    /*border: 2px solid blue; */
+    font-family: "Instrument", Serif;
+    /* font weight valor de 100 a 900 para seter la fuente en bold 
+    font-weight: 900;
+    */
+}
+
+.container .main-container .main-p-text strong{
+    text-shadow: 0.1em 0.1em var(--second-color);
+    color: white;
+
+}
+
+.container .main-container .maps-container{
+    margin: 2em auto;
+}
+
+.container .main-container .maps-container .maps{
+    height: 40vh;
+    width: 50vw;
+}
+
+.container .footer h4{
+    color: rgba(255, 255, 255, 0.73)
+}
+
+
+
+
